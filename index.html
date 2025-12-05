@@ -4,29 +4,116 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Document</title>
+    <style>
+        body{
+            background-image: url(./brAHMI.GIF);
+            background-repeat: no-repeat;
+            background-size: cover;
+          
+        }
+        
+        
+        .container{
+             margin:5% auto;
+             width: 40%;
+             text-align:center ;
+             border: 2px solid black;
+             border-left-style: none;
+             border-right-style: none;
+             border-bottom-style: none;
+             border-top-style: none;
+             padding-bottom: 60px;
+        }
+        .title{
+              font-size: 3rem;
+            width: 100%;
+            color:darkorange;
+        }
+        .form-group input{
+            
+            padding: 15px;
+            border:2px solid black;
+            border-top-style: none;
+            border-left-style: none;
+            border-right-style: none;
+            border-bottom-style: solid;
+            font-weight:bold;
+            background-color:inherit;
+            
+
+        }
+        .form-group input::placeholder{
+            color:white;
+
+        }
+        
+        .form-radio{
+            padding-bottom: 10px;
+            padding-top: 10px;
+            color: blue;
+            font-weight: bold;
+        }
+        .form-checkbox{
+            padding-bottom: 10px;
+            padding-top: 10px;
+            color: blueviolet;
+            font-weight: bold;
+        }
+        .form-file{
+            padding-bottom: 10px;
+            padding-top: 10px;
+            
+        }
+        .form-select{
+            padding-bottom: 10px;
+            padding-top: 10px;
+        
+        }
+        .form-group button{
+            padding-bottom: 10px;
+            padding-top: 10px;
+            margin-top: 40px;
+            width: 30%;
+        background-color: blue;
+        font-size: 1rem;
+        }
+    </style>
 </head>
 <body>
-    <h1>Register</h1>
-    <form action="./login.html">
+    <form class="container" action="./login.html">
+    <h1 class="title">Register Form</h1>
+    
+        <div class="form-group">
     <input type="text" name="name" placeholder="Enter name"/><br>
     <input type="email" name="email" placeholder="Enter email"/><br>
     <input type="password" name="password" placeholder="Enter password"/><br>
     <input type="password" name="password" placeholder="Confirm password"/><br>
     <input type="text" name="number" placeholder="Enter number"/><br>
+    </div>
+    <div class="form-radio">
     <input type="radio" name="gender"/>male
     <input type="radio" name="gender"/>female <br>
+</div>
+<div class="form-checkbox">
     <input type="checkbox" name="education"/>10th
     <input type="checkbox" name="education"/>Inter
     <input type="checkbox" name="education"/>Diploma
     <input type="checkbox" name="education"/>Btech <br>
+    </div>
+    <div class="form-file">
     <input type="file" name="Profilepic"/><br>
+    </div>
+    <div class="form-select">
     <select>
         <option value="">Select your city</option>
         <option value="">Vizianagaram</option>
         <option value="">Vizag</option>
         <option value="">Vijayawada</option>
     </select><br>
+    </div>
+    <div class="form-group">
     <button>Register</button>
+    </div>
     </form>
 
 

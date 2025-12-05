@@ -1,16 +1,101 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Document</title>
+    <style>
+        body {
+            background: #3f5b66;
+            background-image: url(https://www.cinejosh.com/newsimg/newsmainimg/andhra-king-taluka_b_1606250322.jpg);
+            /* background: linear-gradient(90deg, rgba(63, 91, 102, 1) 0%, rgba(87, 199, 133, 1) 50%, rgba(237, 221, 83, 1) 100%);
+        } */
+         background-repeat: no-repeat;
+         background-size: cover;
+        .container{
+           
+            margin:20% auto;
+            width: 35%;
+            border: 1px solid lightsalmon;
+            border-left-style: none;
+            border-right-style: none;
+            border-top: none;
+            text-align: center;
+            padding-bottom: 30px;
+            font-family: monospace;
+            
+            
+        }
+        .title{
+            font-size: 2rem;
+            color:#00264d;
+            
+        }
+        .form-group input{
+            padding: 10px;
+            width: 90%;
+            background-color:inherit;
+            border: none;
+            border-width: 2px;
+            color:lightsalmon;
+            border-bottom-style:solid ;
+            font-size: 1rem;
+            font-weight: bold;
+
+            
+        }
+        .form-group input::placeholder{
+            color:cornsilk
+
+
+        }
+        .form-checkbox{
+          
+            width: 80%;
+            margin:5% auto;
+        
+        }
+        .form-checkbox input,a{
+            text-decoration: none;
+            color: #00264d;
+            margin-left: 50px;
+            font-weight: bold;
+        }
+        .form-group button{
+            background-color: orange;
+            color: white;
+            border: none;
+         margin-top: 20px;
+            width: 60%;
+            padding: 15px;
+            
+
+        }
+
+    </style>
 </head>
+
 <body>
-    <form action="./biographay.html">
-    <input type="email" name="email" placeholder="Enter email"/><br>
-    <input type="password" name="password" placeholder="Enter password"/><br>
-    <button>Login</button>
-   <a target="_blank" href="./forgotpassword.html">forgot password</a>
-   </form>
+    <form class="container" action="./biographay.html">
+    <h1 class="title">User Login</h1>
+    <div class="form-group">
+        <input type="email" placeholder="Email ID" name="email">
+    </div>
+    <div class="form-group">
+        <input type="password" placeholder="password" name="password">
+
+    </div>
+    <div class="form-checkbox">
+        <input type="checkbox"> Remember Me
+        <a href="">Forgot password</a>
+    </div>
+    <div class="form-group">
+        <button>LOGIN</button>
+
+    </div>
+    </form>
+
 </body>
+
 </html>
